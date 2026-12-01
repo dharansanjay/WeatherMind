@@ -172,13 +172,6 @@ Do not commit passwords, API keys, access tokens, or other confidential informat
 - HMM-based estimates should not be used as official weather alerts or as a substitute for forecasts issued by meteorological authorities.
 - The current HMM workflow does not guarantee exact future temperature, precipitation, humidity, or wind-speed values.
 
-## Potential Future Improvements
-
-- Integrate a trusted meteorological data service for current conditions and official forecast information.
-- Expand historical data coverage and supported locations.
-- Introduce additional model evaluation metrics and validation reports.
-- Improve uncertainty communication and model interpretability.
-- Extend the dashboard with additional weather variables and analytical views.
 
 ## Author
 
